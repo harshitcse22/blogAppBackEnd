@@ -9,7 +9,11 @@ const connectWithDb = () =>{
     })
     .then(console.log("DB connected Successfully"))
     .catch((error) =>{
-        console.log(DB facing connection Issues)
+        console.log("DB facing connection Issues");
+        console.log(error);
+        process.exit(1);
     }
   )
-}
+};
+
+module.exports = connectWithDb;
