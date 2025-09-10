@@ -14,4 +14,4 @@ const likeSchema = new mongoose.Schema({
 })
 
 //export 
-module.exports = mongoose.model("comment",commentSchema);
+module.exports = mongoose.model("Like",likeSchema);
